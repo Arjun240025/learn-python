@@ -1,0 +1,6 @@
+a=str(input())
+b=int(input())
+address=input()
+print("My name is:",a)
+print("My age is :",b)
+print("My address is:",address)
